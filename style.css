@@ -1,0 +1,13 @@
+body{
+    color:aliceblue
+}
+h1{
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 300%;
+    border: 2px solid teal;
+    margin: 150px;
+}
+p{
+    color:blue
+}
